@@ -1,0 +1,66 @@
+.templates {
+  padding: 100px 0;
+  position: relative;
+}
+
+.templates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.template-card {
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-10px);
+  }
+
+  &:hover button {
+    transform: scale(1.05);
+  }
+}
+
+.template-preview {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(139, 0, 255, 0.1));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.template-card:hover .template-preview {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(139, 0, 255, 0.2));
+}
+
+.template-icon {
+  font-size: 64px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.template-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.template-desc {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.template-card button {
+  width: 100%;
+}

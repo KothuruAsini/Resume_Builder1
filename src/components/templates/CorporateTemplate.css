@@ -1,0 +1,93 @@
+.corporate-template {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #1a1a1a;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.header .title {
+  font-size: 14px;
+  color: #666;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.header .right {
+  text-align: right;
+}
+
+.header .right p {
+  font-size: 11px;
+  color: #666;
+  margin: 3px 0;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section h2 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #999;
+  padding-bottom: 5px;
+}
+
+.entry {
+  margin-bottom: 10px;
+}
+
+.entry-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.entry-title h3 {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.entry-title span {
+  font-size: 11px;
+  color: #666;
+}
+
+.company-name {
+  font-size: 11px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.institution {
+  font-size: 11px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.entry p {
+  font-size: 11px;
+  color: #333;
+  margin: 3px 0;
+  line-height: 1.4;
+}
